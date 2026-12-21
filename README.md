@@ -8,7 +8,7 @@
 
 I like structure you can see: clear state, small steps, checkpoints, and checks that catch problems early. Mobile platform at [Talabat](https://www.talabat.com) by day: experimentation, observability, reliability and app performance on iOS and Android, and the AI developer tools engineers use every day. In open source I work on the layers apps depend on: Flutter and Dart's networking packages.
 
-<img alt="An animated graph: mobile, AI agents and platform, turning to developer tools, open source and leadership, then compose, then hello" src="assets/intro-graph.svg" width="640">
+<img alt="An animated graph: mobile, AI agents and platform, turning to developer tools, open source and leadership, then compose, then hello" src="assets/intro-graph.svg" width="100%">
 
 <br>
 
