@@ -1,4 +1,4 @@
-<a href="https://brahimg.com"><img alt="Brahim Guaali, Senior Software Engineer: mobile, AI agents, platform, developer tools, open source, leadership. brahimg.com" src="assets/banner.png" width="100%"></a>
+<a href="https://brahimg.com"><img alt="Brahim Guaali. Building in the open: mobile, AI agents, developer tools, open source. brahimg.com" src="assets/banner.png" width="100%"></a>
 
 <br>
 
